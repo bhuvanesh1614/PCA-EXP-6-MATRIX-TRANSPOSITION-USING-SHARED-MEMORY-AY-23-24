@@ -179,7 +179,7 @@ int main()
 }
 
 ## OUTPUT:
+<img width="721" height="447" alt="image" src="https://github.com/user-attachments/assets/9202ebf4-12be-44c0-b743-1fa11f35749b" />
 
 
 ## RESULT:
-Thus the program has been executed by using CUDA to transpose a matrix. It is observed that there are variations shared memory and global memory implementation. The elapsed times are recorded as _______________.
