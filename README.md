@@ -183,3 +183,4 @@ int main()
 
 
 ## RESULT:
+Thus the program has been executed by using CUDA to transpose a matrix. It is observed that there are variations shared memory and global memory implementation. The elapsed times are recorded as 96.898941 ms and 0.044192 ms, respectively. It is observed that different shared memory access patterns result in variations in execution time.
