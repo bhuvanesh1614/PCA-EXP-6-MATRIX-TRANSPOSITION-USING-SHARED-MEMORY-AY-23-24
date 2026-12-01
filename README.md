@@ -61,15 +61,16 @@ Google Colab with NVCC Compiler
 16. End of Algorithm
 
 ## PROGRAM:
+```python
 #include <stdio.h>
 #include <cuda_runtime.h>
 
 #define BDIMX 4
 #define BDIMY 4
 
-__global__ void setRowReadRow(int *C)
+_global_ void setRowReadRow(int *C)
 {
-    __shared__ int tile[BDIMY][BDIMX];
+    _shared_ int tile[BDIMY][BDIMX];
 
     int idx = threadIdx.y * blockDim.x + threadIdx.x;
 
@@ -80,9 +81,9 @@ __global__ void setRowReadRow(int *C)
     C[idx] = tile[threadIdx.y][threadIdx.x];
 }
 
-__global__ void setRowReadCol(int *C)
+_global_ void setRowReadCol(int *C)
 {
-    __shared__ int tile[BDIMY][BDIMX];
+    _shared_ int tile[BDIMY][BDIMX];
 
     int idx = threadIdx.y * blockDim.x + threadIdx.x;
 
@@ -177,6 +178,7 @@ int main()
 
     return 0;
 }
+```
 
 ## OUTPUT:
 <img width="721" height="447" alt="image" src="https://github.com/user-attachments/assets/9202ebf4-12be-44c0-b743-1fa11f35749b" />
