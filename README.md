@@ -262,7 +262,8 @@ int main(int argc, char **argv)
 
 
 ## OUTPUT:
-SHOW YOUR OUTPUT HERE
+<img width="1817" height="675" alt="image" src="https://github.com/user-attachments/assets/cd938904-53d7-46c0-9b8b-d05d1796928e" />
+
 
 ## RESULT:
 Thus the program has been executed by using CUDA to transpose a matrix. It is observed that there are variations shared memory and global memory implementation. The elapsed times are recorded as _______________.
